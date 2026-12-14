@@ -100,7 +100,7 @@ python test.py --interactive
 python test.py --text "ice cream shop" --output results
 ```
 
-首次运行会把 613 MB 权重读入内存，并在 CPU 上完成 12 层前向，通常需要几十秒到几分钟；`test.py` 默认把 OpenBLAS 线程数限制为 4，避免小矩阵多线程反而变慢。
+首次运行会把 613 MB 权重读入内存；在本机 CPU 上模型加载约 0.6 秒，单张图 / 单段文本前向约 0.3 秒。`test.py` 默认把 OpenBLAS 线程数限制为 4，避免小矩阵多线程反而变慢。
 
 ## 验证结果
 
