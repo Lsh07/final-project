@@ -1,0 +1,12 @@
+# Large course-provided files (exceed or are unnecessary for GitHub)
+openclip.npz
+data.csv
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Local run outputs
+results/
+outputs/
+*.tmp
